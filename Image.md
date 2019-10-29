@@ -1,0 +1,1 @@
+Whitesource Logo
